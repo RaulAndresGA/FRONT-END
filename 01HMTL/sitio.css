@@ -1,0 +1,13 @@
+.contenedor{
+    display: flex;
+    align-items: center;
+}
+.texto{
+    flex-grow: 1;
+    text-align: center;
+
+}
+.video{
+    width: 400px;
+    height: 300px;
+}

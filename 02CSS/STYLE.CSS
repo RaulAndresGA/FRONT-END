@@ -1,0 +1,61 @@
+/*
+REglas CSS estan creadas con dos partes:
+1::El selector: Es el elemento HTML al que se le aplicara el estilo. Puede ser un elemento, una clase o un id.
+2::Las declaraciones: Es el bloque de código que contiene las propiedades y valores que se aplicaran al selector
+
+*/
+/*
+EXISTEN 3 TIPOS DE SELECTORES:
+   1:ETIQUETAS - Son las tags de html
+   2: Identificadores - atributo por id
+   3: Clases - atributo por class
+
+*/
+
+
+
+
+h2{
+    color: orange;
+    font-size: 40px;
+}
+div{
+    background-color: yellow;
+}
+span{ 
+    background-color: lightcyan;
+}
+
+/* Ejemplos de regla con selector id */
+#btnAlerta{
+    background-color: red;
+    color: blue;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#btnExitoso{
+    background-color: green;
+    color: burlywood;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Ejemplos de reglas con selector clases */
+.text-20{
+    font-size: 20px;
+}
+.text-32{
+    font-size: 32px;
+}
+.backgorund-skyblue{
+    background-color: skyblue;
+}
+.bg-steelblue{
+    background-color: steelblue;
+}
+.text-white{
+    color: white;
+}
