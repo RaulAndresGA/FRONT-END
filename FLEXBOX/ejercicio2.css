@@ -1,0 +1,58 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+.bloque1{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    background-color: rgb(1, 1, 74);
+    color: white;
+    align-items: baseline;
+    padding: 20px;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 5px;
+    background-color: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    
+}
+.bloque2{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    background-color: lightgray;
+    padding: 2px;
+    
+}
+.bloque3{
+    display: flex;
+   width: 100%;
+   gap: 20px;
+   padding: 10px;
+}
+.vuelo{
+    flex: 1;
+    background-color: lightgray;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+.bloque4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: rgb(1, 1, 74);
+    padding: 20px;
+}
+.footer{
+    color: white;
+    text-align: center;
+    font-size: small;
+}
+
