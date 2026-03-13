@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Ejercicio metodo de pago</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1"></meta>
+        <meta charset="utf-8">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+       
+    </head>
+    <body>
+        <div class="container-fluid">
+            <h1> Agregar metodo de pago</h1>
+            <div class="row">
+                <div class="col-3">
+                    <p>Nombre:</p>
+                </div>
+                <div class="col-9">
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-3">
+                    <p>No tarjeta:</p>
+                </div>
+                <div class="col-9">
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-2">
+                    <p>Mes/Año:</p>
+                </div>
+                <div class="col-4">
+                    <input type="text">
+                </div>
+                <div class="col-2">
+                    <p>CVV:</p>
+                </div>
+                <div class="col-4">
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mensaje">Guardar</button>
+                    <div class="modal fade" id="mensaje" tabindex="-1">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modaltitulo">Guardado con exito</h5>
+                                    <button type="button"class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <p> EL metodo de pago ha sido guardado con exito</p>
+                                </div>
+                                 <div class="modal-footer">
+                                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+                                    <button type="button" class="btn btn-secondary">Aceptar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#mensaje2">Regresar</button>
+                    <div class="modal fade" id="mensaje2" tabindex="-1">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modaltitulo">Los datos se perderan</h5>
+                                    <button type="button"class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <p> Si regresas a la pagina anterior, perderas todos los datos</p>
+                                </div>
+                                 <div class="modal-footer">
+                                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Cancelar</button>
+                                    <button type="button" class="btn btn-secondary">Aceptar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

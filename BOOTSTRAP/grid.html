@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Grid de bootstrap</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1"></meta>
+        <meta charset="utf-8">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+       
+    </head>
+    <body>
+        <div class="container-fluid">
+            <h1> APRENDIENDO GRID DE BOOTSTRAP</h1>
+                <div class="row">
+                    <div class="col bg-danger" >
+                        <h1>1 de 4</h1>
+                    </div>
+                    <div class="col bg-info">
+                        <h1>2 de 4</h1>
+                    </div>
+                    <div class="col bg-success">
+                        <h1>3 de 4</h1>
+                    </div>
+                    <div class="col bg-secondary">
+                        <h1>4 de 4</h1>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col bg-success" >
+                        <h1>1 de 2</h1>
+                        <button class="btn btn-success btn-lg">Exitoso</button>
+                    </div>
+                    <div class="col bg-warning">
+                        <h1>2 de 2</h1>
+                        <h2>Seecciona un sabor de helado</h2>
+                        <ul class="list-group">
+                            <li class="list-group-item">
+                                <input class="form-check-input me-1" type="radio" name="saborHelado" id="vainilla">
+                                <label class="form-check-label" for="vainilla">Vainilla</label>
+                            </li>
+                
+                            <li class="list-group-item">
+                                <input class="form-check-input me-1" type="radio" name="saborHelado" id="fresa">
+                                <label class="form-check-label" for="fresa">fresa</label>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <h1>Ejemplo de columnas con tamaños diferentes</h1>
+                    <div class="row">
+                        <div class="col-2 bg-dark text-white">
+                            1 de 3
+                        </div>
+                        <div class="col-4 bg-danger">
+                            2 de 3
+                        </div>
+                        <div class="col-6 bg-primary">
+                            3 de 3
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </body>
+</html>
